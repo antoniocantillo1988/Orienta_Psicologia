@@ -1,0 +1,13 @@
+﻿# Pide aprobación al salir de los permisos del sandbox; usa el sandbox de escritura del workspace.
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+
+[features]
+memories = true
+
+[memories]
+generate_memories = true
+use_memories = true
+# Evita generar recuerdos a partir de chats que usen web o conectores externos.
+disable_on_external_context = true
+
