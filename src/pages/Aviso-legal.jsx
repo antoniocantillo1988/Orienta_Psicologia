@@ -1,6 +1,6 @@
 // src/pages/AvisoLegal.jsx
 import { useEffect } from 'react';
-import { Link } from 'react-router-dom';
+//import { Link } from 'react-router-dom';
 
 export default function AvisoLegal() {
   useEffect(() => { window.scrollTo(0, 0); }, []);
@@ -8,7 +8,7 @@ export default function AvisoLegal() {
   return (
     <article className="mx-auto max-w-3xl space-y-5 rounded-xl bg-white p-6 text-sm leading-relaxed text-stone-700 shadow-sm sm:p-10">
       <h1 className="font-serif text-2xl font-bold text-tierra-800">Aviso legal</h1>
-      <p>Última actualización: 22 de diciembre de 2026</p>
+      <p>Última actualización: 11 de noviembre de 2026</p>
 
       <h2 className="pt-2 text-lg font-bold text-tierra-800">1. Datos identificativos del titular</h2>
       <p>
