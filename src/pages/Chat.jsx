@@ -243,7 +243,7 @@ export default function Chat() {
             <path strokeLinecap="round" strokeLinejoin="round" d="M13 16h-1v-4h-1m1-4h.01M12 2a10 10 0 100 20 10 10 0 000-20z" />
           </svg>
           <span>
-            <strong>IA ·</strong> Ori está potenciado por inteligencia artificial y sus respuestas son propuestas para la reflexión
+            <strong>IA ·</strong> Ori está potenciado por inteligencia artificial y sus respuestas son propuestas para la reflexión.
             Todo lo que compartas aquí podrá ser utilizado por Orienta Psicologia para conocerte mejor.
           </span>
         </div>
