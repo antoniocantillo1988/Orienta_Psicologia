@@ -60,7 +60,7 @@ export default function Register() {
           <img src="/orienta-icon.png" alt="Orienta" className="mx-auto h-20 w-20 object-contain" />
           <h1 className="text-3xl font-extrabold text-sage-500 mt-2">Orienta</h1>
           <p className="text-[10px] font-medium tracking-[0.32em] text-sage-600">PSICOLOGÍA</p>
-          <p className="mt-2 font-serif text-sm italic text-terracota-500">Acompañamos a quien cuida</p>
+          <p className="mt-2 font-serif text-sm italic text-terracota-500">Acompaño a quien cuida</p>
         </div>
 
         <h2 className="text-xl font-semibold text-tierra-800 mb-6">Crear cuenta</h2>
@@ -135,12 +135,18 @@ export default function Register() {
               required
               className="mt-1 h-4 w-4 shrink-0 accent-sage-600"
             />
-            <span>
-              Acepto que mis datos personales se traten para la prestación del servicio de Orienta Psicología. Más información en la{' '}
-              <Link to="/privacidad" className="font-medium text-sage-700 underline hover:text-sage-900">
+              <span>
+                He leído y acepto la{' '}
+                <a
+                   href="/privacidad"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   className="font-medium text-sage-700 underline hover:text-sage-900"
+                >
                 política de privacidad
-              </Link>.
-            </span>
+                </a>{' '}
+                y entiendo que este es un servicio de orientación y acompañamiento psicosocial no sanitario.
+              </span>
           </label>
 
           {error && (
@@ -156,6 +162,14 @@ export default function Register() {
           >
             {cargando ? 'Creando cuenta…' : 'Crear cuenta'}
           </button>
+
+          <p className="text-[11px] leading-relaxed text-stone-500 pt-1">
+            <strong>Información básica:</strong> Responsable: Antonio Cantillo Rueda. Finalidad: gestionar tu cuenta y prestarte el servicio de acompañamiento. Legitimación: ejecución del servicio y tu consentimiento. Destinatarios: no cedo datos a terceros salvo obligación legal o encargados necesarios (Vercel, TiDB Cloud). Derechos: acceso, rectificación y supresión en{' '}
+            <a href="mailto:info@orientapsicologia.es" className="underline">
+              info@orientapsicologia.es
+            </a>.
+          </p>
+
         </form>
 
         <p className="text-center text-sm text-stone-500 mt-4">

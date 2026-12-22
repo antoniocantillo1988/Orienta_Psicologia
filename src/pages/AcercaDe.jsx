@@ -24,7 +24,7 @@ const servicios = [
     color: 'bg-sage-100 text-sage-600',
     titulo: 'Orientación familiar',
     texto:
-      'Cuando hay tensión en la familia en torno al cuidado, ofrecemos pautas de comunicación clara y orientación del entorno para que todos remen en la misma dirección.',
+      'Cuando hay tensión en la familia en torno al cuidado, ofrezco pautas de comunicación clara y orientación del entorno para que todos remen en la misma dirección.',
   },
 ];
 

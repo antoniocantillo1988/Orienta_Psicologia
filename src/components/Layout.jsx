@@ -14,7 +14,7 @@ import { api } from '../lib/api';
 import FeedbackPopout from './FeedbackPopout';
 
 const AVISO_LEGAL =
-  'Aviso Legal: Antonio Cantillo Rueda, con número de Colegiado COPAO AO14923 acogido al Código Deontológico de Psicología, a la Política de Protección de datos y privacidad acorde a la LOPD.';
+  'Aviso Legal: Antonio Cantillo Rueda, Psicólogo Colegiado (COPAO nº AO14923), sujeto al Código Deontológico de la Psicología, al RGPD y a la LOPDGDD.';
 
 function NavItem({ to, icon: Icon, children, onClick, end = false, notification = false }) {
   return (
@@ -213,7 +213,7 @@ export default function Layout({ children }) {
         <footer className="border-t border-crema-200 bg-crema-100 px-6 py-6 text-center">
           <p className="mx-auto max-w-3xl text-xs leading-relaxed text-stone-500">
             {AVISO_LEGAL}{' '}
-            <Link to="/privacidad" className="font-medium text-sage-700 underline hover:text-sage-900">
+            <Link to="/Aviso-legal" className="font-medium text-sage-700 underline hover:text-sage-900">
               Ver más
             </Link>
           </p>

@@ -5,8 +5,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { LifeBuoy, Brain, BadgeCheck, HeartHandshake } from 'lucide-react';
 
 const testimonios = [
-  { texto: 'Las sesiones con Antonio han sido un antes y un después. Me ha ayudado a gestionar mi ansiedad de una forma muy práctica.', autor: 'María G.', perfil: 'Estudiante de Derecho' },
-  { texto: 'Gracias al trabajo en neurodesarrollo con mi hijo, hemos notado una mejora increíble en su autonomía y confianza.', autor: 'Carlos R.', perfil: 'Padre de familia' },
+  { texto: 'Tuve la suerte de acompañar a Antonio durante su formación y de seguir contando con él posteriormente en nuestro servicio de atención por chat. Además de su preparación como profesional de la psicología, destacaría su sensibilidad, su capacidad de escucha y la calidez con la que acompaña a las personas en momentos difíciles. Es una persona comprometida, resolutiva y con una gran calidad humana, de esas con las que da gusto trabajar y compartir equipo. Sin duda, un profesional al que recomendaría tanto por sus competencias como por su manera de estar y acompañar.', autor: 'E. B.', perfil: 'Profesional en activo' },
+  { texto: 'Tuve la suerte de coincidir con Antonio como compañero de clase en la universidad y puedo dar fe de su gran ética de trabajo. Es una persona sumamente trabajadora, responsable e implicada en cada proyecto que asume. Siempre aporta implicación y calidad en todo lo que hace. Un valor seguro para cualquier proyecto.', autor: 'N. M. C.', perfil: 'Compañera de formación' },
   { texto: 'El enfoque resolutivo de Antonio es lo que más destaco. Herramientas reales para el día a día.', autor: 'Laura M.', perfil: 'Profesional en activo' },
 ];
 

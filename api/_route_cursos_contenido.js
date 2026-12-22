@@ -49,7 +49,7 @@ export default async function handler(req, res) {
         && ['activa', 'pendiente'].includes(curso.inscripcion_estado);
       return json(res, 403, {
         error: gestionarMembresia
-          ? 'Tu pago mensual necesita revisión. Te llevaremos a Stripe para actualizarlo.'
+          ? 'Tu pago mensual necesita revisión. Te llevo a Stripe para actualizarlo.'
           : curso.tipo_acceso === 'membresia' && Number(curso.membresia_activa) === 1
             ? 'Tu membresía incluye este curso. Inscríbete desde el catálogo para añadirlo a Campus Orienta.'
           : curso.tipo_acceso === 'gratis'

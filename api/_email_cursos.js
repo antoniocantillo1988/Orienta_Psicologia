@@ -197,8 +197,8 @@ export async function enviarConfirmacionCita({ usuarioId, citaId, email, nombre,
     <div style="padding:16px;border-radius:12px;background:#f7f4ed"><p><strong>Fecha:</strong> ${escapar(fechaEspanola(fecha))}</p>
     <p><strong>Hora:</strong> ${escapar(String(hora || '').slice(0, 5))} (hora peninsular española)</p>
     <p><strong>Modalidad:</strong> ${escapar(modalidad || 'Por confirmar')}</p>${sede ? `<p><strong>Ubicación:</strong> ${escapar(sede)}</p>` : ''}
-    ${enlace ? `<p><strong>Videollamada:</strong> <a href="${escapar(enlace)}">Abrir enlace seguro</a></p>` : '<p>Si es una sesión online, te enviaremos el enlace cuando esté disponible.</p>'}</div>
-    <p>Te enviaremos un recordatorio el día anterior.</p>`;
+    ${enlace ? `<p><strong>Videollamada:</strong> <a href="${escapar(enlace)}">Abrir enlace seguro</a></p>` : '<p>Si es una sesión online, te envio el enlace cuando esté disponible.</p>'}</div>
+    <p>Te envio un recordatorio el día anterior.</p>`;
   return encolarYEnviar({
     usuarioId, cursoId: 0, tipo: 'confirmacion_cita', periodo: `cita-${citaId}`, email,
     asunto: `Cita reservada para el ${fechaEspanola(fecha)}`, contenido,
