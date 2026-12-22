@@ -31,8 +31,8 @@ const servicios = [
 const pasos = [
   {
     icon: ClipboardList,
-    titulo: 'Evaluación inicial',
-    texto: 'Analizamos la situación del cuidador o cuidadora y de su familiar para identificar los focos de sobrecarga y las áreas prioritarias.',
+    titulo: 'Sesión de acogida',
+    texto: 'Conversamos sobre cómo estás viviendo el cuidado, qué dificultades encuentras y qué apoyos te resultan prioritarios.',
   },
   {
     icon: Route,
@@ -85,7 +85,7 @@ export default function AcercaDe() {
             Mi labor se centra en el acompañamiento y atención individualizada 
             al cuidador/a, ofreciendo herramientas prácticas para el día a día, la gestión del estrés derivado de
             la atención prolongada y la mejora de la calidad de vida en el entorno familiar, trabajando
-            con otros profesionales sociosanitarios cuando el caso lo requiere.
+            con otros profesionales especialistas cuando resulta necesario.
           </blockquote>
 
           <ul className="mt-5 space-y-3">

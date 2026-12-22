@@ -201,7 +201,7 @@ export default function Citas() {
             <textarea
               value={motivo}
               onChange={(e) => setMotivo(e.target.value)}
-              placeholder="Motivo de consulta (opcional)"
+              placeholder="Motivo de intervención (opcional)"
               rows={3}
               className="w-full border border-teal-200 rounded-lg p-2.5 text-sm"
             />
