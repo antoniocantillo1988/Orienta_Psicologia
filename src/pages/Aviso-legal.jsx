@@ -1,6 +1,6 @@
 // src/pages/AvisoLegal.jsx
 import { useEffect } from 'react';
-//import { Link } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 
 export default function AvisoLegal() {
   useEffect(() => { window.scrollTo(0, 0); }, []);
