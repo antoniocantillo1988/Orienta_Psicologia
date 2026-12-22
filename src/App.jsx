@@ -18,6 +18,7 @@ import AdminCitas from './pages/AdminCitas';
 import AdminUsuarios from './pages/AdminUsuarios';
 import AcercaDe from './pages/AcercaDe';
 import Privacidad from './pages/Privacidad';
+import AvisoLegal from './pages/Aviso-legal';
 import PreguntasFrecuentes from './pages/PreguntasFrecuentes';
 
 const AdminTalleres = lazy(() => import('./pages/AdminTalleres'));
@@ -46,6 +47,7 @@ export default function App() {
             <Route path="/login" element={<Login />} />
             <Route path="/registro" element={<Register />} />
             <Route path="/privacidad" element={<Privacidad />} />
+            <Route path="/aviso-legal" element={<AvisoLegal />} />
 
             {/* Requieren sesión */}
             <Route path="/campus" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
