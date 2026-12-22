@@ -213,7 +213,7 @@ export default function Layout({ children }) {
         <footer className="border-t border-crema-200 bg-crema-100 px-6 py-6 text-center">
           <p className="mx-auto max-w-3xl text-xs leading-relaxed text-stone-500">
             {AVISO_LEGAL}{' '}
-            <Link to="/Aviso-legal" className="font-medium text-sage-700 underline hover:text-sage-900">
+            <Link to="/aviso-legal" className="font-medium text-sage-700 underline hover:text-sage-900">
               Ver más
             </Link>
           </p>
