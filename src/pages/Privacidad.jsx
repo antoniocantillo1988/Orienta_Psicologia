@@ -18,13 +18,13 @@ export default function Privacidad() {
       <h2 className="pt-2 text-lg font-bold text-tierra-800">2. Datos que recogemos</h2>
       <ul className="list-disc space-y-1 pl-5">
         <li>Registro e inicio de sesión: nombre de usuario, correo electrónico y contraseña (cifrada).</li>
-        <li>Reservas de consulta: fecha, hora, modalidad y el motivo de consulta si lo escribes.</li>
+        <li>Reservas de consulta: fecha, hora, modalidad y el motivo de intervención si lo escribes.</li>
         <li>Chat, tareas e informes: el contenido que introduces en esas secciones.</li>
         <li>Formulario de opinión: las respuestas que envías voluntariamente.</li>
         <li>Datos técnicos necesarios para el funcionamiento del sitio.</li>
       </ul>
       <p>
-        El motivo de consulta y otros datos sobre salud o situación personal son categoría especial
+        El motivo de intervención y otros datos sobre salud o situación personal son categoría especial
         (art. 9 RGPD) y solo se tratan con tu consentimiento explícito.
       </p>
 
