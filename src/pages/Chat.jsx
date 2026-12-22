@@ -170,10 +170,10 @@ export default function Chat() {
         {mensajes.length === 0 ? (
           <div className="text-center py-10">
             <p className="text-stone-400 text-sm">
-              ¡Hola! Soy Ori. ¿En qué te gustaría reflexionar hoy?
+              ¡Hola! Soy Ori, tu asistente de orientación psicoeducativa con inteligencia artificial.
               <br />
-              Puedes contarme lo que te preocupa, preguntarme sobre desarrollo infantil
-              o simplemente explorar tus pensamientos.
+              Puedo reflexionar sobre tu situación cotidiana. ¿Por dónde te gustaría empezar?
+              
             </p>
           </div>
         ) : (
@@ -243,8 +243,8 @@ export default function Chat() {
             <path strokeLinecap="round" strokeLinejoin="round" d="M13 16h-1v-4h-1m1-4h.01M12 2a10 10 0 100 20 10 10 0 000-20z" />
           </svg>
           <span>
-            <strong>IA ·</strong> Ori está potenciado por inteligencia artificial.
-            Todo lo que compartas aquí podrá ser utilizado en terapia para conocerte mejor.
+            <strong>IA ·</strong> Ori está potenciado por inteligencia artificial y sus respuestas son propuestas para la reflexión
+            Todo lo que compartas aquí podrá ser utilizado por Orienta Psicologia para conocerte mejor.
           </span>
         </div>
       </div>

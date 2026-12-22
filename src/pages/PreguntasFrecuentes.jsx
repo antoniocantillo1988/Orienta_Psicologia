@@ -8,8 +8,8 @@ const preguntas = [
     respuesta: 'A familiares y personas cuidadoras de personas con Alzheimer u otras enfermedades neurodegenerativas que necesitan apoyo para comprender lo que están viviendo, cuidar su bienestar y encontrar herramientas prácticas para el día a día.',
   },
   {
-    pregunta: '¿Necesito que mi familiar tenga un diagnóstico de Alzheimer?',
-    respuesta: 'No es imprescindible que exista un diagnóstico confirmado. El acompañamiento se centra en ti y en cómo estás viviendo el cuidado. La valoración y el tratamiento médico de tu familiar corresponden a sus profesionales sanitarios.',
+    pregunta: '¿Puedo solicitar orientación si mi familiar tiene dificultades de memoria?',
+    respuesta: 'Sí. Puedes solicitar acompañamiento aunque todavía no sepas qué explica esas dificultades. Nos centramos en cómo estás viviendo el cuidado y en encontrar pautas prácticas para tu día a día.',
   },
   {
     pregunta: '¿Puedo acudir aunque sea otro familiar quien se encargue principalmente de los cuidados?',
