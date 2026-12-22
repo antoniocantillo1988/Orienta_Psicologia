@@ -119,7 +119,7 @@ function MenuLateral({ onNavigate }) {
 
       <div className="mt-8 space-y-4">
         <a
-          href="https://wa.me/34678766839"
+          href="https://wa.me/34644464305"
           target="_blank"
           rel="noopener noreferrer"
           className="flex items-center gap-2 text-sm font-semibold text-sage-600 hover:text-sage-800"

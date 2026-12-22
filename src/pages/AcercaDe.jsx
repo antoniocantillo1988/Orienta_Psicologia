@@ -195,7 +195,7 @@ export default function AcercaDe() {
               Atención a domicilio en Málaga capital y online.
             </p>
             <a
-              href="https://wa.me/34678766839"
+              href="https://wa.me/34644464305"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary mt-4"

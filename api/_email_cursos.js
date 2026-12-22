@@ -31,7 +31,7 @@ function plantilla(titulo, contenido, appUrl) {
         <hr style="margin:28px 0 16px;border:0;border-top:1px solid #e8e1d6">
         <p style="margin:0;color:#62513e;font-size:12px;font-weight:bold">Antonio Cantillo Rueda · Psicólogo colegiado COPAO nº AO14923</p>
         <p style="margin:4px 0;color:#777;font-size:12px">Orienta Psicología · <a href="mailto:info@orientapsicologia.es" style="color:#526b58">info@orientapsicologia.es</a></p>
-        <p style="margin:4px 0;color:#777;font-size:12px"><a href="https://www.orientapsicologia.es" style="color:#526b58">www.orientapsicologia.es</a> · <a href="https://wa.me/34678766839" style="color:#526b58">+34 678 766 839</a></p>
+        <p style="margin:4px 0;color:#777;font-size:12px"><a href="https://www.orientapsicologia.es" style="color:#526b58">www.orientapsicologia.es</a> · <a href="https://wa.me/34644464305" style="color:#526b58">+34 678 766 839</a></p>
         <p style="margin-top:14px;color:#777;font-size:11px">Recibes este mensaje por tu cuenta, inscripción o cita en Orienta Psicología.</p>
       </div>
     </div></body></html>`;

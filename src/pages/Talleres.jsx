@@ -16,7 +16,7 @@ import { api } from '../lib/api';
 import { useAuth } from '../context/AuthContext';
 
 const CONTACTO_TALLERES =
-  'https://wa.me/34678766839?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20pr%C3%B3ximos%20talleres.';
+  'https://wa.me/34644464305?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20los%20pr%C3%B3ximos%20talleres.';
 
 function precioCurso(curso) {
   if (curso.tipo_acceso === 'membresia') return null;

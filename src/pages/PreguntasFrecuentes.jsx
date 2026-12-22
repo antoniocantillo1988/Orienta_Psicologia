@@ -225,7 +225,7 @@ export default function PreguntasFrecuentes() {
         <p className="mt-2 text-sm text-stone-600">Puedes solicitar una cita o escribirme si necesitas resolver una duda antes.</p>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
           <Link to="/citas" className="btn-primary inline-flex items-center gap-2">Solicitar cita <ArrowRight size={16} /></Link>
-          <a href="https://wa.me/34678766839" target="_blank" rel="noopener noreferrer" className="btn-outline inline-flex items-center gap-2"><MessageCircle size={16} />Consultar por WhatsApp</a>
+          <a href="https://wa.me/34644464305" target="_blank" rel="noopener noreferrer" className="btn-outline inline-flex items-center gap-2"><MessageCircle size={16} />Consultar por WhatsApp</a>
         </div>
       </section>
     </div>
