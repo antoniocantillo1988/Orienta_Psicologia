@@ -5,8 +5,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { LifeBuoy, Brain, BadgeCheck, HeartHandshake } from 'lucide-react';
 
 const testimonios = [
-  { texto: 'Tuve la suerte de acompañar a Antonio durante su formación y de seguir contando con él posteriormente en nuestro servicio de atención por chat. Además de su preparación como profesional de la psicología, destacaría su sensibilidad, su capacidad de escucha y la calidez con la que acompaña a las personas en momentos difíciles. Es una persona comprometida, resolutiva y con una gran calidad humana, de esas con las que da gusto trabajar y compartir equipo. Sin duda, un profesional al que recomendaría tanto por sus competencias como por su manera de estar y acompañar.', autor: 'E. B.', perfil: 'Profesional en activo' },
-  { texto: 'Tuve la suerte de coincidir con Antonio como compañero de clase en la universidad y puedo dar fe de su gran ética de trabajo. Es una persona sumamente trabajadora, responsable e implicada en cada proyecto que asume. Siempre aporta implicación y calidad en todo lo que hace. Un valor seguro para cualquier proyecto.', autor: 'N. M. C.', perfil: 'Compañera de formación' },
+  { texto: 'Tuve la suerte de acompañar a Antonio durante su formación y de seguir contando con él posteriormente en nuestro servicio de atención por chat. ', autor: 'E. B.', perfil: 'Profesional en activo' },
+  { texto: 'Además de su preparación como profesional de la psicología, destacaría su sensibilidad, su capacidad de escucha y la calidez con la que acompaña a las personas en momentos difíciles.', autor: 'E. B.', perfil: 'Profesional en activo' },
+  { texto: 'Es una persona comprometida, resolutiva y con una gran calidad humana, de esas con las que da gusto trabajar y compartir equipo. Sin duda, un profesional al que recomendaría tanto por sus competencias como por su manera de estar y acompañar.', autor: 'E. B.', perfil: 'Profesional en activo' },
+  { texto: 'Tuve la suerte de coincidir con Antonio como compañero de clase en la universidad y puedo dar fe de su gran ética de trabajo. ', autor: 'N. M. C.', perfil: 'Compañera de formación' },
+  { texto: 'Es una persona sumamente trabajadora, responsable e implicada en cada proyecto que asume. Siempre aporta implicación y calidad en todo lo que hace. Un valor seguro para cualquier proyecto', autor: 'N. M. C.', perfil: 'Profesional en activo' },
   { texto: 'El enfoque resolutivo de Antonio es lo que más destaco. Herramientas reales para el día a día.', autor: 'Laura M.', perfil: 'Profesional en activo' },
 ];
 
@@ -54,7 +57,7 @@ export default function Home() {
             <p className="mt-3 font-serif text-2xl font-bold text-sage-600">
               Acompañamiento a personas que cuidan
             </p>
-            <p className="mt-1 font-serif italic text-terracota-500">Acompañamos a quien cuida</p>
+            <p className="mt-1 font-serif italic text-terracota-500">Acompaño a quien cuida</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
               <Link to="/citas" className="btn-primary">Pedir cita</Link>
               <Link to="/registro" className="btn-outline">Crear cuenta</Link>

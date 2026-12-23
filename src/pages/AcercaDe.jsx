@@ -32,7 +32,7 @@ const pasos = [
   {
     icon: ClipboardList,
     titulo: 'Sesión de acogida',
-    texto: 'Conversamos sobre cómo estás viviendo el cuidado, qué dificultades encuentras y qué apoyos te resultan prioritarios.',
+    texto: 'Hablo sobre cómo estás viviendo el cuidado, qué dificultades encuentras y qué apoyos te resultan prioritarios.',
   },
   {
     icon: Route,
@@ -42,7 +42,7 @@ const pasos = [
   {
     icon: RefreshCw,
     titulo: 'Seguimiento y coordinación',
-    texto: 'Revisamos la evolución y ajustamos las estrategias a las necesidades cambiantes del entorno familiar.',
+    texto: 'Reviso la evolución y ajusto las estrategias a las necesidades cambiantes del entorno familiar.',
   },
 ];
 
@@ -149,7 +149,7 @@ export default function AcercaDe() {
 
         {/* Metodología */}
         <section className={cristal}>
-          <h2 className="font-serif text-2xl font-bold text-tierra-800">Cómo trabajamos</h2>
+          <h2 className="font-serif text-2xl font-bold text-tierra-800">Cómo trabajo</h2>
           <div className="mt-5 grid gap-6 md:grid-cols-3">
             {pasos.map(({ icon: Icon, titulo, texto }, i) => (
               <div key={titulo}>
