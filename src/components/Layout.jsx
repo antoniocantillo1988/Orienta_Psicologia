@@ -74,7 +74,7 @@ function MenuLateral({ onNavigate }) {
     <div className="flex h-full flex-col justify-between">
       <div>
         <Marca onClick={onNavigate} />
-        <p className="mt-3 font-serif text-sm italic text-terracota-500">Acompañamos a quien cuida</p>
+        <p className="mt-3 font-serif text-sm italic text-terracota-500">Acompaño a quien cuida</p>
 
         {/* Para todo el mundo */}
         <nav className="mt-8 space-y-1">

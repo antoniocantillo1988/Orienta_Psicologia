@@ -272,7 +272,7 @@ export async function enviarCertificadoCurso({ usuarioId, cursoId, email, nombre
 
 export async function enviarRecordatorioSemanal({ usuarioId, cursoId, email, nombre, curso, periodo, progreso, pendientes }) {
   const lista = pendientes.map((item) => `<li style="margin:8px 0"><strong>${escapar(item.titulo)}</strong>${item.tema ? ` · ${escapar(item.tema)}` : ''}${item.tipo ? ` <span style="color:#777">(${escapar(item.tipo)})</span>` : ''}</li>`).join('');
-  const contenido = `<p>Hola ${escapar(nombre)}, esta semana te acompañamos a continuar con <strong>${escapar(curso.titulo)}</strong>.</p>
+  const contenido = `<p>Hola ${escapar(nombre)}, esta semana te acompaño a continuar con <strong>${escapar(curso.titulo)}</strong>.</p>
     <p>Llevas completado el <strong>${progreso}%</strong>. Te quedan estas actividades:</p>
     <ul>${lista}</ul><p>Entra al campus para seguir a tu ritmo.</p>`;
   return encolarYEnviar({

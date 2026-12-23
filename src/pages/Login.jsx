@@ -44,7 +44,7 @@ export default function Login() {
           <img src="/orienta-icon.png" alt="Orienta" className="mx-auto h-20 w-20 object-contain" />
           <h1 className="text-3xl font-extrabold text-sage-500 mt-2">Orienta</h1>
           <p className="text-[10px] font-medium tracking-[0.32em] text-sage-600">PSICOLOGÍA</p>
-          <p className="mt-2 font-serif text-sm italic text-terracota-500">Acompañamos a quien cuida</p>
+          <p className="mt-2 font-serif text-sm italic text-terracota-500">Acompaño a quien cuida</p>
         </div>
 
         <h2 className="text-xl font-semibold text-tierra-800 mb-6">Iniciar sesión</h2>

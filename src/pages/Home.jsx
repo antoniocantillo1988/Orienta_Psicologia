@@ -57,7 +57,8 @@ export default function Home() {
             <p className="mt-3 font-serif text-2xl font-bold text-sage-600">
               Acompañamiento a personas que cuidan
             </p>
-            <p className="mt-1 font-serif italic text-terracota-500">Acompaño a quien cuida</p>
+            <p className="mt-1 font-serif italic text-terracota-500">Ya has cuidado bastante, es hora de cuidar de ti.
+            </p>
             <div className="mt-8 flex flex-wrap justify-center gap-3 md:justify-start">
               <Link to="/citas" className="btn-primary">Pedir cita</Link>
               <Link to="/registro" className="btn-outline">Crear cuenta</Link>
